@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "cresca": {
+      "type": "http",
+      "url": "https://mcp.cresca.xyz/mcp"
+    }
+  }
+}

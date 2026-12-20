@@ -1,0 +1,16 @@
+{
+  "name": "cresca",
+  "displayName": "Cresca",
+  "version": "1.0.0",
+  "description": "Send transactional email from Cursor. Cresca's MCP server lets the agent send email from your own verified domain, check delivery, manage templates and images, and add contacts.",
+  "author": {
+    "name": "Cresca",
+    "url": "https://www.cresca.xyz"
+  },
+  "homepage": "https://www.cresca.xyz/cursor",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": ["email", "transactional email", "mcp", "send email", "email api", "templates"],
+  "category": "integrations",
+  "mcpServers": "./mcp.json"
+}
